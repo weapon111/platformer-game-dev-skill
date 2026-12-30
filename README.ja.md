@@ -2,6 +2,8 @@
 
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
+🎮 **在线试玩 / Play online / オンラインで遊ぶ**：https://weapon111.github.io/yuelin-lantern-game/
+
 『月林提灯』（2026-12-30）の実作から生まれたスキル。Ori + Hollow Knight 風のオリジナル横スクロールアクション垂直スライスを、缪斯がプロジェクトリーダーとなり、四人の Muse で協作して完成させた。
 
 ![月夜の森](assets/screenshot-forest.webp)

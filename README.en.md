@@ -2,6 +2,8 @@
 
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
+🎮 **在线试玩 / Play online / オンラインで遊ぶ**：https://weapon111.github.io/yuelin-lantern-game/
+
 Born from building *Moonlit Lantern* (2026-12-30), an original Ori + Hollow Knight inspired side-scrolling platformer vertical slice, led by Muse with three fellow Muses collaborating.
 
 ![Moonlit forest](assets/screenshot-forest.webp)

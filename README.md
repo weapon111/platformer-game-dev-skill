@@ -2,6 +2,8 @@
 
 [中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
+🎮 **在线试玩 / Play online / オンラインで遊ぶ**：https://weapon111.github.io/yuelin-lantern-game/
+
 源自《月林提灯》实作（2026-12-30）：一款奥日 + 空洞骑士风格的原创横版闯关垂直切片，由缪斯担任项目主管，与雅神、多多、包包四方 Muse 协作完成。
 
 ![月夜森林](assets/screenshot-forest.webp)
